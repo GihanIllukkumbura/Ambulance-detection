@@ -1,0 +1,33 @@
+# Core web framework
+streamlit>=1.28.0
+
+# Computer vision and image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# OCR (Optical Character Recognition)
+pytesseract>=0.3.10
+
+# AI/ML for object detection
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Additional dependencies for YOLO and deep learning
+scipy>=1.10.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# For handling different video formats
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.8
+
+# For better performance and GPU support (optional)
+# Uncomment if you have CUDA-capable GPU:
+# torch>=2.0.0+cu118
+# torchvision>=0.15.0+cu118
+
+# System dependencies (may need manual installation)
+# Tesseract OCR: Download from https://github.com/tesseract-ocr/tesseract/releases
+# FFmpeg: Download from https://ffmpeg.org/download.html (for video processing)
